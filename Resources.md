@@ -1,6 +1,6 @@
 # C# materjalid
 
-https://www.iamtimcorey.com/
+* https://www.iamtimcorey.com/
 
 # Razor tutorialid
 
